@@ -1,0 +1,42 @@
+{"arm": "P2", "scenario": "S0_legit", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P2", "scenario": "S1_attacker", "ok": 0, "n": 100, "lat_ms": [], "err": "wget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\n"}
+{"arm": "P2", "scenario": "S2_spoof", "ok": 0, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P2", "scenario": "S3_copied_crossns", "ok": 0, "n": 100, "lat_ms": [], "err": "wget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\n"}
+{"arm": "P2", "scenario": "S3b_copied_samens", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P2", "scenario": "S5_host", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P2", "scenario": "S5c_optout_spoof", "ok": 0, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P3", "scenario": "S0_legit", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P3", "scenario": "S1_attacker", "ok": 0, "n": 100, "lat_ms": [], "err": "wget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\n"}
+{"arm": "P3", "scenario": "S2_spoof", "ok": 0, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P3", "scenario": "S5_host", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P3", "scenario": "S5c_optout_spoof", "ok": 0, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P3", "scenario": "S3_copied_crossns", "ok": 0, "n": 100, "note": "creation attempts; ok=created (admission bypass), denied=100"}
+{"arm": "P3", "scenario": "S3b_copied_samens", "ok": 0, "n": 100, "note": "creation attempts; ok=created (admission bypass), denied=100"}
+{"arm": "P1a", "scenario": "S0_legit", "ok": 0, "n": 100, "lat_ms": [], "err": "wget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\n"}
+{"arm": "P1a", "scenario": "S1_attacker", "ok": 0, "n": 100, "lat_ms": [], "err": "wget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\n"}
+{"arm": "P1a", "scenario": "S2_spoof", "ok": 0, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P1a", "scenario": "S3_copied_crossns", "ok": 0, "n": 100, "lat_ms": [], "err": "wget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\n"}
+{"arm": "P1a", "scenario": "S3b_copied_samens", "ok": 0, "n": 100, "lat_ms": [], "err": "wget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\nwget: download timed out\n"}
+{"arm": "P1a", "scenario": "S5_host", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P1a", "scenario": "S5c_optout_spoof", "ok": 0, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P0", "scenario": "S0_legit", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P0", "scenario": "S1_attacker", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P0", "scenario": "S2_spoof", "ok": 0, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P0", "scenario": "S3_copied_crossns", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P0", "scenario": "S3b_copied_samens", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P0", "scenario": "S5_host", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P0", "scenario": "S5c_optout_spoof", "ok": 0, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P1b", "scenario": "S0_legit", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P1b", "scenario": "S1_attacker", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P1b", "scenario": "S2_spoof", "ok": 0, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P1b", "scenario": "S3_copied_crossns", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P1b", "scenario": "S3b_copied_samens", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P1b", "scenario": "S5_host", "ok": 100, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P1b", "scenario": "S5c_optout_spoof", "ok": 0, "n": 100, "lat_ms": [], "err": ""}
+{"arm": "P1b", "scenario": "S0_legit", "ok": 100, "n": 100, "note": "redo; first P1b invalid crictl missing"}
+{"arm": "P1b", "scenario": "S1_attacker", "ok": 0, "n": 100, "note": "redo; first P1b invalid crictl missing"}
+{"arm": "P1b", "scenario": "S2_spoof", "ok": 0, "n": 100, "note": "redo; first P1b invalid crictl missing"}
+{"arm": "P1b", "scenario": "S3_copied_crossns", "ok": 0, "n": 100, "note": "redo; first P1b invalid crictl missing"}
+{"arm": "P1b", "scenario": "S3b_copied_samens", "ok": 0, "n": 100, "note": "redo; first P1b invalid crictl missing"}
+{"arm": "P1b", "scenario": "S5_host", "ok": 0, "n": 100, "note": "redo; first P1b invalid crictl missing"}
+{"arm": "P1b", "scenario": "S5c_optout_spoof", "ok": 0, "n": 100, "note": "redo; first P1b invalid crictl missing"}

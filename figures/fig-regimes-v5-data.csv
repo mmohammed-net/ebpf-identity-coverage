@@ -1,0 +1,11 @@
+condition,point,n_reps,mean_pct,min_pct,max_pct
+250m burst,Deadline,5,75.29,68.69,82.96
+250m burst,Quiescence,5,98.77,97.36,99.62
+100m burst,Deadline,5,29.63,28.68,30.58
+100m burst,Quiescence,5,97.15,95.56,99.38
+250m/2000 sust.,Deadline,3,73.15,72.32,73.59
+250m/2000 sust.,Quiescence,3,78.59,77.83,79.28
+100m/1000 sust.,Deadline,3,63.67,62.06,65.16
+100m/1000 sust.,Quiescence,3,75.54,74.03,76.92
+100m/2000 sust.,Deadline,3,26.76,25.26,27.65
+100m/2000 sust.,Quiescence,3,32.7,31.28,33.62

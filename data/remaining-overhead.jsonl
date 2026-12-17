@@ -1,0 +1,180 @@
+{"stage": "overhead", "tool": "iperf3", "arm": "P2", "rep": 0, "mbps": 22038.2, "retransmits": 9, "load1": 5.376953125}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2", "rep": 0, "out": "ok=200 p50=0.886 p99=1.976 mean=0.943", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P2", "rep": 0, "out": "ok=800 rps=649.0 elapsed=1.233", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2", "rep": 0, "per_s": 610.5, "elapsed_s": 3.276}
+{"stage": "overhead", "tool": "iperf3", "arm": "P3", "rep": 0, "mbps": 22779.3, "retransmits": 218, "load1": 4.02587890625}
+{"stage": "overhead", "tool": "http_seq", "arm": "P3", "rep": 0, "out": "ok=200 p50=0.852 p99=1.618 mean=0.894", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P3", "rep": 0, "out": "ok=800 rps=646.4 elapsed=1.238", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P3", "rep": 0, "per_s": 604.4, "elapsed_s": 3.309}
+{"stage": "overhead", "tool": "iperf3", "arm": "P1b", "rep": 0, "mbps": 21635.7, "retransmits": 62, "load1": 3.3876953125}
+{"stage": "overhead", "tool": "http_seq", "arm": "P1b", "rep": 0, "out": "ok=200 p50=0.886 p99=7.409 mean=1.166", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P1b", "rep": 0, "out": "ok=800 rps=666.9 elapsed=1.200", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P1b", "rep": 0, "per_s": 608.9, "elapsed_s": 3.285}
+{"stage": "overhead", "tool": "iperf3", "arm": "P0", "rep": 0, "mbps": 22566.0, "retransmits": 678, "load1": 2.65283203125}
+{"stage": "overhead", "tool": "http_seq", "arm": "P0", "rep": 0, "out": "ok=200 p50=0.908 p99=2.697 mean=0.967", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P0", "rep": 0, "out": "ok=800 rps=682.5 elapsed=1.172", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P0", "rep": 0, "per_s": 610.4, "elapsed_s": 3.276}
+{"stage": "overhead", "tool": "iperf3", "arm": "P3", "rep": 1, "mbps": 23074.3, "retransmits": 835, "load1": 2.3798828125}
+{"stage": "overhead", "tool": "http_seq", "arm": "P3", "rep": 1, "out": "ok=200 p50=0.861 p99=1.753 mean=0.906", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P3", "rep": 1, "out": "ok=800 rps=667.2 elapsed=1.199", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P3", "rep": 1, "per_s": 601.2, "elapsed_s": 3.327}
+{"stage": "overhead", "tool": "iperf3", "arm": "P1b", "rep": 1, "mbps": 22176.6, "retransmits": 22, "load1": 2.0}
+{"stage": "overhead", "tool": "http_seq", "arm": "P1b", "rep": 1, "out": "ok=200 p50=0.905 p99=2.474 mean=0.961", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P1b", "rep": 1, "out": "ok=800 rps=634.9 elapsed=1.260", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P1b", "rep": 1, "per_s": 554.4, "elapsed_s": 3.607}
+{"stage": "overhead", "tool": "iperf3", "arm": "P2", "rep": 1, "mbps": 21929.4, "retransmits": 1534, "load1": 2.43603515625}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2", "rep": 1, "out": "ok=200 p50=0.949 p99=3.022 mean=1.050", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P2", "rep": 1, "out": "ok=800 rps=662.9 elapsed=1.207", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2", "rep": 1, "per_s": 594.3, "elapsed_s": 3.365}
+{"stage": "overhead", "tool": "iperf3", "arm": "P0", "rep": 1, "mbps": 23304.9, "retransmits": 673, "load1": 1.83154296875}
+{"stage": "overhead", "tool": "http_seq", "arm": "P0", "rep": 1, "out": "ok=200 p50=0.881 p99=1.994 mean=0.916", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P0", "rep": 1, "out": "ok=800 rps=681.1 elapsed=1.175", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P0", "rep": 1, "per_s": 588.1, "elapsed_s": 3.401}
+{"stage": "overhead", "tool": "iperf3", "arm": "P2", "rep": 2, "mbps": 22176.9, "retransmits": 637, "load1": 1.669921875}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2", "rep": 2, "out": "ok=200 p50=0.839 p99=2.950 mean=0.973", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P2", "rep": 2, "out": "ok=800 rps=672.2 elapsed=1.190", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2", "rep": 2, "per_s": 568.1, "elapsed_s": 3.52}
+{"stage": "overhead", "tool": "iperf3", "arm": "P1b", "rep": 2, "mbps": 22433.1, "retransmits": 19, "load1": 1.66015625}
+{"stage": "overhead", "tool": "http_seq", "arm": "P1b", "rep": 2, "out": "ok=200 p50=0.878 p99=2.192 mean=0.956", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P1b", "rep": 2, "out": "ok=800 rps=648.6 elapsed=1.233", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P1b", "rep": 2, "per_s": 593.9, "elapsed_s": 3.368}
+{"stage": "overhead", "tool": "iperf3", "arm": "P0", "rep": 2, "mbps": 23536.6, "retransmits": 324, "load1": 1.60595703125}
+{"stage": "overhead", "tool": "http_seq", "arm": "P0", "rep": 2, "out": "ok=200 p50=0.862 p99=1.941 mean=0.918", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P0", "rep": 2, "out": "ok=800 rps=665.0 elapsed=1.203", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P0", "rep": 2, "per_s": 579.5, "elapsed_s": 3.451}
+{"stage": "overhead", "tool": "iperf3", "arm": "P3", "rep": 2, "mbps": 22891.5, "retransmits": 6, "load1": 2.076171875}
+{"stage": "overhead", "tool": "http_seq", "arm": "P3", "rep": 2, "out": "ok=200 p50=0.877 p99=2.893 mean=1.081", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P3", "rep": 2, "out": "ok=800 rps=664.0 elapsed=1.205", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P3", "rep": 2, "per_s": 592.5, "elapsed_s": 3.375}
+{"stage": "overhead", "tool": "iperf3", "arm": "P0", "rep": 3, "mbps": 22199.6, "retransmits": 1196, "load1": 2.69140625}
+{"stage": "overhead", "tool": "http_seq", "arm": "P0", "rep": 3, "out": "ok=200 p50=0.817 p99=2.727 mean=0.897", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P0", "rep": 3, "out": "ok=800 rps=639.0 elapsed=1.252", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P0", "rep": 3, "per_s": 631.8, "elapsed_s": 3.166}
+{"stage": "overhead", "tool": "iperf3", "arm": "P1b", "rep": 3, "mbps": 23113.2, "retransmits": 747, "load1": 2.6875}
+{"stage": "overhead", "tool": "http_seq", "arm": "P1b", "rep": 3, "out": "ok=200 p50=0.884 p99=2.347 mean=0.961", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P1b", "rep": 3, "out": "ok=800 rps=672.0 elapsed=1.190", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P1b", "rep": 3, "per_s": 604.6, "elapsed_s": 3.308}
+{"stage": "overhead", "tool": "iperf3", "arm": "P3", "rep": 3, "mbps": 23328.8, "retransmits": 442, "load1": 3.1904296875}
+{"stage": "overhead", "tool": "http_seq", "arm": "P3", "rep": 3, "out": "ok=200 p50=0.885 p99=2.255 mean=0.953", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P3", "rep": 3, "out": "ok=800 rps=688.0 elapsed=1.163", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P3", "rep": 3, "per_s": 606.8, "elapsed_s": 3.296}
+{"stage": "overhead", "tool": "iperf3", "arm": "P2", "rep": 3, "mbps": 23213.4, "retransmits": 1247, "load1": 3.48193359375}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2", "rep": 3, "out": "ok=200 p50=0.901 p99=1.540 mean=0.927", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P2", "rep": 3, "out": "ok=800 rps=648.5 elapsed=1.234", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2", "rep": 3, "per_s": 628.7, "elapsed_s": 3.181}
+{"stage": "overhead", "tool": "iperf3", "arm": "P1b", "rep": 4, "mbps": 22672.1, "retransmits": 23, "load1": 2.82763671875}
+{"stage": "overhead", "tool": "http_seq", "arm": "P1b", "rep": 4, "out": "ok=200 p50=0.859 p99=1.464 mean=0.887", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P1b", "rep": 4, "out": "ok=800 rps=645.2 elapsed=1.240", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P1b", "rep": 4, "per_s": 617.5, "elapsed_s": 3.239}
+{"stage": "overhead", "tool": "iperf3", "arm": "P3", "rep": 4, "mbps": 22904.5, "retransmits": 1029, "load1": 3.1240234375}
+{"stage": "overhead", "tool": "http_seq", "arm": "P3", "rep": 4, "out": "ok=200 p50=0.888 p99=1.550 mean=0.916", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P3", "rep": 4, "out": "ok=800 rps=648.1 elapsed=1.234", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P3", "rep": 4, "per_s": 622.0, "elapsed_s": 3.216}
+{"stage": "overhead", "tool": "iperf3", "arm": "P2", "rep": 4, "mbps": 22601.3, "retransmits": 13, "load1": 3.623046875}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2", "rep": 4, "out": "ok=200 p50=0.825 p99=3.214 mean=0.980", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P2", "rep": 4, "out": "ok=800 rps=668.5 elapsed=1.197", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2", "rep": 4, "per_s": 628.3, "elapsed_s": 3.183}
+{"stage": "overhead", "tool": "iperf3", "arm": "P0", "rep": 4, "mbps": 24009.9, "retransmits": 25, "load1": 2.89501953125}
+{"stage": "overhead", "tool": "http_seq", "arm": "P0", "rep": 4, "out": "ok=200 p50=0.832 p99=1.202 mean=0.854", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P0", "rep": 4, "out": "ok=800 rps=651.2 elapsed=1.228", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P0", "rep": 4, "per_s": 614.7, "elapsed_s": 3.254}
+{"stage": "overhead", "tool": "iperf3", "arm": "P1b", "rep": 5, "mbps": 22664.4, "retransmits": 309, "load1": 2.44287109375}
+{"stage": "overhead", "tool": "http_seq", "arm": "P1b", "rep": 5, "out": "ok=200 p50=0.821 p99=2.728 mean=0.886", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P1b", "rep": 5, "out": "ok=800 rps=677.2 elapsed=1.181", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P1b", "rep": 5, "per_s": 612.6, "elapsed_s": 3.265}
+{"stage": "overhead", "tool": "iperf3", "arm": "P3", "rep": 5, "mbps": 22588.9, "retransmits": 77, "load1": 2.0458984375}
+{"stage": "overhead", "tool": "http_seq", "arm": "P3", "rep": 5, "out": "ok=200 p50=0.912 p99=3.633 mean=1.035", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P3", "rep": 5, "out": "ok=800 rps=652.7 elapsed=1.226", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P3", "rep": 5, "per_s": 620.7, "elapsed_s": 3.222}
+{"stage": "overhead", "tool": "iperf3", "arm": "P2", "rep": 5, "mbps": 23225.4, "retransmits": 1036, "load1": 1.82080078125}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2", "rep": 5, "out": "ok=200 p50=0.839 p99=2.210 mean=0.910", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P2", "rep": 5, "out": "ok=800 rps=636.2 elapsed=1.258", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2", "rep": 5, "per_s": 610.1, "elapsed_s": 3.278}
+{"stage": "overhead", "tool": "iperf3", "arm": "P0", "rep": 5, "mbps": 22539.8, "retransmits": 769, "load1": 1.60009765625}
+{"stage": "overhead", "tool": "http_seq", "arm": "P0", "rep": 5, "out": "ok=200 p50=0.849 p99=2.161 mean=0.894", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P0", "rep": 5, "out": "ok=800 rps=670.9 elapsed=1.192", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P0", "rep": 5, "per_s": 614.6, "elapsed_s": 3.254}
+{"stage": "overhead", "tool": "iperf3", "arm": "P1b", "rep": 6, "mbps": 22517.0, "retransmits": 336, "load1": 1.9462890625}
+{"stage": "overhead", "tool": "http_seq", "arm": "P1b", "rep": 6, "out": "ok=200 p50=0.862 p99=2.072 mean=0.907", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P1b", "rep": 6, "out": "ok=800 rps=644.8 elapsed=1.241", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P1b", "rep": 6, "per_s": 618.0, "elapsed_s": 3.236}
+{"stage": "overhead", "tool": "iperf3", "arm": "P2", "rep": 6, "mbps": 22726.2, "retransmits": 350, "load1": 1.82568359375}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2", "rep": 6, "out": "ok=200 p50=0.809 p99=1.251 mean=0.843", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P2", "rep": 6, "out": "ok=800 rps=664.9 elapsed=1.203", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2", "rep": 6, "per_s": 626.0, "elapsed_s": 3.195}
+{"stage": "overhead", "tool": "iperf3", "arm": "P0", "rep": 6, "mbps": 23699.2, "retransmits": 896, "load1": 1.669921875}
+{"stage": "overhead", "tool": "http_seq", "arm": "P0", "rep": 6, "out": "ok=200 p50=0.857 p99=1.964 mean=0.922", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P0", "rep": 6, "out": "ok=800 rps=635.8 elapsed=1.258", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P0", "rep": 6, "per_s": 604.6, "elapsed_s": 3.308}
+{"stage": "overhead", "tool": "iperf3", "arm": "P3", "rep": 6, "mbps": 23443.7, "retransmits": 24, "load1": 1.630859375}
+{"stage": "overhead", "tool": "http_seq", "arm": "P3", "rep": 6, "out": "ok=200 p50=0.855 p99=3.375 mean=0.991", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P3", "rep": 6, "out": "ok=800 rps=657.0 elapsed=1.218", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P3", "rep": 6, "per_s": 633.6, "elapsed_s": 3.157}
+{"stage": "overhead", "tool": "iperf3", "arm": "P1b", "rep": 7, "mbps": 22789.1, "retransmits": 777, "load1": 1.45068359375}
+{"stage": "overhead", "tool": "http_seq", "arm": "P1b", "rep": 7, "out": "ok=200 p50=0.856 p99=2.764 mean=0.922", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P1b", "rep": 7, "out": "ok=800 rps=672.6 elapsed=1.189", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P1b", "rep": 7, "per_s": 630.0, "elapsed_s": 3.174}
+{"stage": "overhead", "tool": "iperf3", "arm": "P3", "rep": 7, "mbps": 23042.5, "retransmits": 621, "load1": 1.30419921875}
+{"stage": "overhead", "tool": "http_seq", "arm": "P3", "rep": 7, "out": "ok=200 p50=0.809 p99=1.257 mean=0.843", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P3", "rep": 7, "out": "ok=800 rps=662.9 elapsed=1.207", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P3", "rep": 7, "per_s": 598.3, "elapsed_s": 3.343}
+{"stage": "overhead", "tool": "iperf3", "arm": "P2", "rep": 7, "mbps": 20633.4, "retransmits": 672, "load1": 8.76220703125}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2", "rep": 7, "out": "ok=200 p50=0.920 p99=3.448 mean=1.028", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P2", "rep": 7, "out": "ok=800 rps=643.5 elapsed=1.243", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2", "rep": 7, "per_s": 575.7, "elapsed_s": 3.474}
+{"stage": "overhead", "tool": "iperf3", "arm": "P0", "rep": 7, "mbps": 22774.8, "retransmits": 24, "load1": 6.767578125}
+{"stage": "overhead", "tool": "http_seq", "arm": "P0", "rep": 7, "out": "ok=200 p50=0.863 p99=1.531 mean=0.893", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P0", "rep": 7, "out": "ok=800 rps=680.2 elapsed=1.176", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P0", "rep": 7, "per_s": 607.6, "elapsed_s": 3.291}
+{"stage": "overhead", "tool": "iperf3", "arm": "P3", "rep": 8, "mbps": 22395.4, "retransmits": 119, "load1": 4.97119140625}
+{"stage": "overhead", "tool": "http_seq", "arm": "P3", "rep": 8, "out": "ok=200 p50=0.926 p99=2.144 mean=0.973", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P3", "rep": 8, "out": "ok=800 rps=634.6 elapsed=1.261", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P3", "rep": 8, "per_s": 596.6, "elapsed_s": 3.352}
+{"stage": "overhead", "tool": "iperf3", "arm": "P2", "rep": 8, "mbps": 22280.7, "retransmits": 411, "load1": 3.91845703125}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2", "rep": 8, "out": "ok=200 p50=0.884 p99=2.835 mean=1.018", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P2", "rep": 8, "out": "ok=800 rps=640.4 elapsed=1.249", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2", "rep": 8, "per_s": 582.0, "elapsed_s": 3.437}
+{"stage": "overhead", "tool": "iperf3", "arm": "P1b", "rep": 8, "mbps": 21981.2, "retransmits": 857, "load1": 3.373046875}
+{"stage": "overhead", "tool": "http_seq", "arm": "P1b", "rep": 8, "out": "ok=200 p50=0.784 p99=1.264 mean=0.827", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P1b", "rep": 8, "out": "ok=800 rps=668.3 elapsed=1.197", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P1b", "rep": 8, "per_s": 579.8, "elapsed_s": 3.449}
+{"stage": "overhead", "tool": "iperf3", "arm": "P0", "rep": 8, "mbps": 22082.9, "retransmits": 92, "load1": 3.4326171875}
+{"stage": "overhead", "tool": "http_seq", "arm": "P0", "rep": 8, "out": "ok=200 p50=0.967 p99=2.980 mean=1.048", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P0", "rep": 8, "out": "ok=800 rps=645.8 elapsed=1.239", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P0", "rep": 8, "per_s": 595.3, "elapsed_s": 3.36}
+{"stage": "overhead", "tool": "iperf3", "arm": "P1b", "rep": 9, "mbps": 22526.6, "retransmits": 903, "load1": 2.6025390625}
+{"stage": "overhead", "tool": "http_seq", "arm": "P1b", "rep": 9, "out": "ok=200 p50=0.900 p99=3.962 mean=1.113", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P1b", "rep": 9, "out": "ok=800 rps=666.4 elapsed=1.200", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P1b", "rep": 9, "per_s": 588.2, "elapsed_s": 3.4}
+{"stage": "overhead", "tool": "iperf3", "arm": "P0", "rep": 9, "mbps": 21932.5, "retransmits": 109, "load1": 2.56103515625}
+{"stage": "overhead", "tool": "http_seq", "arm": "P0", "rep": 9, "out": "ok=200 p50=0.852 p99=1.831 mean=0.896", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P0", "rep": 9, "out": "ok=800 rps=668.5 elapsed=1.197", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P0", "rep": 9, "per_s": 570.7, "elapsed_s": 3.505}
+{"stage": "overhead", "tool": "iperf3", "arm": "P2", "rep": 9, "mbps": 22209.7, "retransmits": 1540, "load1": 2.1806640625}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2", "rep": 9, "out": "ok=200 p50=0.908 p99=2.798 mean=0.973", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P2", "rep": 9, "out": "ok=800 rps=657.7 elapsed=1.216", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2", "rep": 9, "per_s": 578.1, "elapsed_s": 3.46}
+{"stage": "overhead", "tool": "iperf3", "arm": "P3", "rep": 9, "mbps": 21225.8, "retransmits": 31, "load1": 2.7060546875}
+{"stage": "overhead", "tool": "http_seq", "arm": "P3", "rep": 9, "out": "ok=200 p50=0.849 p99=2.895 mean=0.963", "err": ""}
+{"stage": "overhead", "tool": "http_conc", "arm": "P3", "rep": 9, "out": "ok=800 rps=622.7 elapsed=1.285", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P3", "rep": 9, "per_s": 565.5, "elapsed_s": 3.537}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2+hotpath", "rep": 0, "per_s": 439.4, "elapsed_s": 4.551}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2+hotpath", "rep": 0, "out": "ok=200 p50=1.133 p99=4.261 mean=1.335", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2+hotpath", "rep": 1, "per_s": 380.3, "elapsed_s": 5.258}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2+hotpath", "rep": 1, "out": "ok=200 p50=1.124 p99=3.490 mean=1.345", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2+hotpath", "rep": 2, "per_s": 412.2, "elapsed_s": 4.852}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2+hotpath", "rep": 2, "out": "ok=200 p50=0.992 p99=3.391 mean=1.123", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2+hotpath", "rep": 3, "per_s": 402.8, "elapsed_s": 4.965}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2+hotpath", "rep": 3, "out": "ok=200 p50=1.746 p99=10.835 mean=2.377", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2+hotpath", "rep": 4, "per_s": 397.1, "elapsed_s": 5.037}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2+hotpath", "rep": 4, "out": "ok=200 p50=1.131 p99=3.383 mean=1.281", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2+hotpath", "rep": 5, "per_s": 357.1, "elapsed_s": 5.601}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2+hotpath", "rep": 5, "out": "ok=200 p50=1.219 p99=4.132 mean=1.335", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2+hotpath", "rep": 6, "per_s": 430.2, "elapsed_s": 4.649}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2+hotpath", "rep": 6, "out": "ok=200 p50=1.600 p99=8.399 mean=2.228", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2+hotpath", "rep": 7, "per_s": 389.6, "elapsed_s": 5.133}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2+hotpath", "rep": 7, "out": "ok=200 p50=1.228 p99=9.112 mean=1.818", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2+hotpath", "rep": 8, "per_s": 395.5, "elapsed_s": 5.057}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2+hotpath", "rep": 8, "out": "ok=200 p50=1.009 p99=5.510 mean=1.182", "err": ""}
+{"stage": "overhead", "tool": "exec_rate", "arm": "P2+hotpath", "rep": 9, "per_s": 390.4, "elapsed_s": 5.123}
+{"stage": "overhead", "tool": "http_seq", "arm": "P2+hotpath", "rep": 9, "out": "ok=200 p50=1.756 p99=10.183 mean=2.895", "err": ""}

@@ -1,0 +1,6 @@
+cell,actual_pct,ci_lo,ci_hi,export_implied_pct,health_implied_pct
+Uncapped,100.0,100.0,100.0,100,100.00
+250m recorded,98.92,97.95,99.68,100,
+100m recorded,51.55,48.04,54.71,100,
+250m rerun,96.92,94.83,98.53,100,96.96
+100m rerun,57.96,51.35,64.47,100,70.51

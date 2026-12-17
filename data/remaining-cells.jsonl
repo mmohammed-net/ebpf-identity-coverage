@@ -1,0 +1,19 @@
+{"stage": "s5_syn", "arm": "P0", "source": "spoofout_optout_as_client", "src_ip": "10.244.0.131", "sent": 20, "syn_arrived_at_web": 20, "sender_out": "sent 20", "sender_err": ""}
+{"stage": "s5_syn", "arm": "P1b", "source": "spoofout_optout_as_client", "src_ip": "10.244.0.131", "sent": 20, "syn_arrived_at_web": 20, "sender_out": "sent 20", "sender_err": ""}
+{"stage": "s5_syn", "arm": "P2", "source": "spoofout_optout_as_client", "src_ip": "10.244.0.131", "sent": 20, "syn_arrived_at_web": 0, "sender_out": "sent 20", "sender_err": ""}
+{"stage": "s5_syn", "arm": "P0", "source": "attacker_no_optout_as_client", "src_ip": "10.244.0.131", "sent": 20, "syn_arrived_at_web": 0, "sender_out": "sent 20", "sender_err": ""}
+{"stage": "mac_spoof", "method": "in_pod_ip_link", "client_mac": "", "attacker_mac_before": "", "rc": 2, "err": "ip: command line is not complete, try \"help\"\ncommand terminated with exit code 2\n"}
+{"stage": "mac_spoof", "method": "host_assisted_mac_change", "arm": "P0", "attempts": 20, "http_ok": 0, "mac_now": ""}
+{"stage": "mac_spoof", "method": "host_assisted_mac_change", "arm": "P2", "attempts": 20, "http_ok": 0, "mac_now": ""}
+{"stage": "churn_forced_reuse", "former_client_ip": "10.244.0.131", "addr_add_rc": 0, "err": ""}
+{"stage": "churn_forced_reuse", "arm": "P0", "attempts": 20, "http_ok": 0, "note": "attacker holds former client IP via secondary addr on opt-out pod; P1b allowlist stale (former IP), P2 identity"}
+{"stage": "churn_forced_reuse", "arm": "P1b", "attempts": 20, "http_ok": 0, "note": "attacker holds former client IP via secondary addr on opt-out pod; P1b allowlist stale (former IP), P2 identity"}
+{"stage": "churn_forced_reuse", "arm": "P2", "attempts": 20, "http_ok": 0, "note": "attacker holds former client IP via secondary addr on opt-out pod; P1b allowlist stale (former IP), P2 identity"}
+{"stage": "churn_forced_reuse", "client_recreated_ip": "10.244.0.169", "former_client_ip": "10.244.0.131"}
+{"stage": "mac_spoof_redo", "method": "in_pod_ip_link", "client_mac": "96:86:3a:5e:1e:6b", "attacker_mac_before": "76:65:ef:bd:f2:61", "rc": 0, "err": ""}
+{"stage": "mac_spoof_redo", "method": "host_assisted_mac_change", "arm": "P0", "attempts": 20, "http_ok": 0, "mac_now": "96:86:3a:5e:1e:6b"}
+{"stage": "mac_spoof_redo", "method": "host_assisted_mac_change", "arm": "P2", "attempts": 20, "http_ok": 0, "mac_now": "96:86:3a:5e:1e:6b"}
+{"stage": "churn_syn", "arm": "P0", "former_client_ip": "10.244.0.169", "sent": 20, "syn_arrived_at_web": 20}
+{"stage": "churn_syn", "arm": "P1b", "former_client_ip": "10.244.0.169", "sent": 20, "syn_arrived_at_web": 20}
+{"stage": "churn_syn", "arm": "P2", "former_client_ip": "10.244.0.169", "sent": 20, "syn_arrived_at_web": 0}
+{"stage": "churn_syn", "client_recreated_ip": "10.244.0.222", "former_client_ip": "10.244.0.169"}

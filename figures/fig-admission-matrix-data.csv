@@ -1,0 +1,6 @@
+arm,Legit,Attacker,Spoof,S3 copied cross-ns,S3b copied same-ns*,Host- Network
+P0 none,100,100,0,100,100,100
+P1a ipBlock,0,0,0,0,0,100
+P1b iptables,100,0,0,0,0,0
+P2 identity,100,0,0,0,100,100
+P3 +admission,100,0,0,0,0,100

@@ -1,0 +1,270 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{url}
+\emergencystretch=3em
+\Urlmuskip=0mu plus 1mu
+\def\UrlBreaks{\do\/\do-\do_}
+\title{Supplementary Material: Lag Becomes Loss:\\
+Identity Policy and eBPF Telemetry Coverage Under Sustained Load}
+\author{Muzzamil Mohammed\\ Independent Researcher, Fremont, CA, USA}
+\date{2026-12-17}
+\begin{document}
+\maketitle
+
+This supplement inventories the superseded predecessor blocks behind the
+main manuscript, with a provenance chronology and the reconciliation of
+historical zero readings. No number from any block below is pooled with
+the claim-bearing cells in the main paper, and no new experiments are
+reported here. Terminology follows the main paper: the
+\textit{metrics channel} is the Tetragon exec metric for the unique
+binary path; the \textit{export channel} is the exported event stream
+(counter or streamed log IDs; post-hoc log retrieval is a
+rotation-bounded read of the same channel). ``Attempted'' is generator
+fork count; ``confirmed'' is waitpid exit-0 count. Predecessor coverage
+blocks used attempted denominators without waitpid confirmation unless
+stated otherwise.
+
+\section{Provenance chronology}
+
+Dates are from run-report narrative; raw records carry no timestamps
+except the Block~B sequence/restart/host block, so intra-day order on
+2026-12-16 is report-asserted, not raw-verifiable. Raw-record
+composition is fully enumerated: recorded-coverage 12 records,
+recorded-coverage-cap 6, remaining-coverage 85 (50 coverage + 30
+sequence + 5 rate-limit), coverage-rerun-full-counters 30,
+controlled-telemetry 78 (60 rate + 15 invalid sequence + 3 restart),
+controlled-telemetry2 18 (15 sequence rerun + 3 ID-matching),
+sustained/burst 34, host-restart-seq 50 (15 sequence + 8 restart + 12
+host attempts + 3 P3 creation + 12 config/done). No unexplained records
+remain.
+
+\begin{enumerate}
+\item \textbf{2026-12-15, recorded coverage (partial).} Uncapped
+1/4/16/64 workers $\times$ 3 reps, $n=$1k/4k/16k/32k attempted, all
+100\%, export-failed 0; capped 250m 97.24/98.74/97.16\% and 100m
+54.46/51.13/58.73\% (attempted denominator, drain unstated,
+export-family counters only). The initial ``silent loss'' reading
+(export-failed $=0$ while exported counts fell) was later withdrawn:
+the export-failure counter cannot report earlier-stage loss or lag.
+
+\item \textbf{2026-12-16, recorded completion.} Coverage primary
+10 reps/cap (16 workers, 16,000 attempted/rep): uncapped 100\%, 250m
+mean 98.92\% (rep range 95.56--100), 100m mean 51.55\%
+(40.46--58.59); 250m grade cells at 4/32 workers, 10 reps each.
+Export-failed and rate-limit-dropped were 0 in all loss cells. These
+single-drain readings conflated backlog with loss; the cells were not
+re-drained, so any lag/loss split is cross-block inference from the
+later burst-to-quiescence block. Rate-limit arm (C2): 16,000 attempted
+per rep; rep~0 exported 32,054 (burst allowance), reps 1--4 reported
+export-channel loss within 0.05--0.06 points (claim-bearing; inventoried
+in the main paper).
+
+\item \textbf{2026-12-16, recorded sequence (predecessor).} 3 caps
+$\times$ 10 reps, 500$\times$3 steps + 16,000 load execs/rep:
+uncapped 5,000/5,000 steps complete; 250m 4,914/5,000; 100m 3,858/5,000
+with 2 zero reps (reps 1 and 5: steps observed 0, load coverage
+58.29\%/33.78\%), the other 8 reps 427--500 complete. Raw fields are
+\texttt{steps\_observed} and \texttt{seq\_complete} with no channel, no
+confirmation, and no per-step or ID data; how \texttt{seq\_complete}
+was derived is not reconstructible from stored fields. These zero reps
+(channel/confirmation unstated in raw) remain unexplained; predecessor
+only, no numbers used in the main paper.
+
+\item \textbf{2026-12-16, controlled blocks.} Rate cells (60,
+confirmed denominator) and ID-matching (3) are claim-bearing and
+inventoried in the main paper. Predecessors from the same day:
+restart 1/cap (40,000 confirmed; new-pod exec 0 through end+30~s,
+censored); an invalid sequence attempt (15 records, confirmed 0/1500 in
+all reps due to a busybox argv0 bug, yet step metrics $\approx$500/step
+and log completes 0--231---correctly excluded, and a denominator-trap
+demonstration); and a sequence rerun (15 records, confirmed
+1500/1500): uncapped export-channel log complete 500$\times$5 (one rep
+metrics-channel steps 123/124/124 vs log 500, cause not isolated),
+250m log complete 354--436 with metrics-channel steps 483--500, 100m
+log complete 80 once and 0 in 4/5 reps with metrics-channel steps
+489--500. The controlled log channel was reportedly streamed
+(\texttt{kubectl logs -f}); see Section~3.
+
+\item \textbf{2026-12-16, full-counter rerun.} 3 caps $\times$ 10 reps,
+16,000 attempted/rep, fixed 8~s drain, higher/variable rates
+(1,934--2,927/s at 100m): 250m 96.92\%, 100m 57.96\%
+(39.51--74.42/rep); export-family counters zero while health counters
+report loss (outcome~A). Because the window is unclosed, the
+window-end identity $R_1=$ ringbuf $-$ (queue-received $+$ queue-lost)
+fails here at 100m (per-rep $R_1=-13{,}226$ to $+19{,}841$; $R_1=0$
+uncapped/250m) and the (bpf\_missed $+$ queue\_lost)/3 allocation is
+meaningless in these cells (pooled residual $+12.47$ points). This
+block is the measured counterexample showing the identity is a
+closed-window property. Not an estimator input.
+
+\item \textbf{2026-12-17, Blocks A--C (claim-bearing).} Burst to
+quiescence (13) and sustained load (21); host \texttt{allow-localhost}
+isolation, restart mid-load (8), sequence ID (15); offline
+estimator/forecast/alerts. Inventoried in the main paper. Burst 100m
+29.63\% deadline $\rightarrow$ 97.15\% quiescence (means) supersedes
+the single-drain predecessor readings above.
+\end{enumerate}
+
+\section{Full inventory of superseded and invalid blocks}
+
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.20\textwidth}p{0.24\textwidth}p{0.26\textwidth}p{0.24\textwidth}@{}}
+\toprule
+Block & Design & Denominator / channels & Status \\
+\midrule
+Pilot spoof cells (2026-12-15) &
+17 conditions $\times$1 + 3 spot tries; 10 attempts; 3~s deny timeout &
+HTTP GET success; tcpdump (1 diagnostic) &
+Feasibility only; superseded by recorded policy; no main-paper numbers \\
+Coverage recorded, partial (2026-12-15) &
+Uncapped 4 worker levels (1k/4k/16k/32k att., 3 reps each); capped
+2 caps $\times$3 reps, 16,000 att./rep; 568--1,460 exec/s uncapped &
+Attempted, no confirmed denominator; export family only
+(exported/export-failed/rate-limit-dropped) &
+Superseded; ``silent loss'' reading withdrawn \\
+Coverage recorded, completion (2026-12-16) &
+3 caps $\times$10 reps (16 workers) + 250m grade 4/32 workers
+$\times$10 reps; 16,000 att./rep &
+Attempted; export family only; drain unstated &
+Superseded single-drain reading (100m mean 51.6\%); not estimator input \\
+Coverage rerun, full counters (2026-12-16) &
+3 caps $\times$10 reps; 16,000 att./rep; capped
+$\sim$1,934--2,927 exec/s at 100m; fixed 8~s drain &
+Attempted; 15 named counters + \texttt{bpf\_missed} when nonzero &
+Export counters zero while health counters report loss; $R_1$ and
+allocation break at 100m (unclosed window); not estimator input \\
+Sequence recorded (2026-12-16) &
+3 caps $\times$10 reps; 500 seq $\times$3 steps + 16,000 load/rep &
+Attempted steps; confirmation and channel unstated in raw &
+Predecessor only; zero reps unexplained (Section~3); no main-paper numbers \\
+Controlled restart predecessor (2026-12-16) &
+1/cap = 3; 40,000 confirmed; delete $\sim$8.5~s &
+Confirmed; scrape errors &
+Blind window censored; superseded by Block~B restart (8 reps) \\
+Controlled sequence, invalid attempt (2026-12-16) &
+3 caps $\times$5 = 15; busybox argv0 bug &
+Confirmed 0/1500 all reps; step metrics $\sim$500/step &
+Excluded; denominator-trap demonstration \\
+Controlled sequence rerun (2026-12-16) &
+3 caps $\times$5 = 15; 1,500 confirmed steps/rep &
+Confirmed; streamed export-channel log + metrics-channel steps &
+Log zeros at 100m (4/5) mechanism not isolated; one uncapped
+metrics-channel undercount rep unexplained; superseded by Block~B
+sequence ID \\
+Invalid policy attempts (2026-12-15/16) &
+First iptables pass, first MAC attempt, first P3 pod-name cell,
+first Cilium restore &
+Retained in raw data, labeled in reports &
+Excluded from all cells; retained for audit \\
+Aborted controlled starts (2026-12-16) &
+Two starts discarded, no aborted data in JSONL &
+Report-asserted; absence of records is not verifiable from raw &
+Disclosed as report-asserted \\
+\bottomrule
+\end{tabular}
+\normalsize
+
+\section{Historical zero readings: reconciliation}
+
+Three distinct zero blocks must not be conflated.
+
+\textbf{Recorded burst-sequence zeros (unexplained).} The 100m zero
+reps in the 2026-12-16 recorded sequence (Section~1, item~3) have no
+channel or confirmation recorded in raw and no ID data. They remain
+unexplained. They are predecessor evidence only; no main-paper number
+depends on them.
+
+\textbf{Controlled export-channel log zeros (mechanism not isolated).}
+In the controlled sequence rerun, the 100m export-channel log was
+complete 80 once and 0 in 4/5 reps while metrics-channel steps showed
+489--500 per step. The controlled report describes the log capture as
+streamed. These zeros are consistent with a retrieval/streaming
+artifact, but the exact mechanism (stream falling behind rotation,
+\texttt{kubectl logs -f} tail loss, or other) was not isolated and is
+untested. The one controlled uncapped metrics-channel undercount rep
+(steps 123/124/124 vs log 500) is likewise unexplained.
+
+\textbf{Block~B post-hoc zeros (isolated as rotation).} In the
+claim-bearing sequence-ID block, post-hoc \texttt{kubectl logs}
+returned 0 sequence IDs in 15/15 reps, while streamed file-tail and
+streamed kubectl export-channel captures were identical every rep
+(complete 500/500 uncapped, 431--458 at 250m, 410--449 at 100m;
+duplicates 0, unexpected 0). Log rotation (10~MB $\times$ 5 backups
+$\approx$60~MB window; uncapped reps exported 114--134~MB) isolates
+this block's post-hoc zeros as a retrieval artifact. It does not
+literally explain the controlled zeros above, which were reportedly
+streamed at 100m, where Block~B capped export volume (33--41~MB)
+stayed inside the rotation window and post-hoc files matched streamed
+captures.
+
+\section{ID-matching provenance}
+
+The 3,000/3,000-per-cap ID-matching result rests on 3 records
+(one per cap) in a separate file/stage
+(\texttt{stage=controlled\_idmatch}) from the 60 controlled rate cells,
+which are complete in a different file with no ID-match field. The
+supported reading is therefore 3 extra runs outside the 180,000
+rate-cell total. Each record contains attempted $=$ confirmed $=$
+3,000, metrics-channel exec 3,000, and export-channel exec/exit log
+lines $=$ unique IDs $=$ 3,000 (no duplicates observed as counted).
+The records carry no rate, rep, tag, timestamp, counters, or ID lists:
+the reported 2000/s rate, the streamed capture mode, and set-identity
+against the expected ID set rest on report text and cannot be
+re-verified from raw. The claim's scope is matchability at $n=3{,}000$
+in short cells; sustained export-channel delivery remains
+counter-measured, not ID-matched.
+
+\section{Reproducibility notes}
+
+Seeds: policy 20261215, controlled 20261216, sustained 20261217 (the
+latter two report-asserted outside the harness). Sustained cap-block
+order was 250m $\rightarrow$ 100m $\rightarrow$ uncapped, randomized
+within cap. Attempted equaled confirmed in sustained+burst
+(7,768,000), controlled rate cells (180,000), Block~B sequence
+(31,500/rep), and restart (180,000/rep). Counter onsets in the main
+paper are first 1~s scrapes above zero in estimated generator time
+(scrape time minus estimated generator start, 250~ms progress cadence),
+hence interval-censored to $\approx$1~s with sub-second alignment
+error; controlled BPF-missed onset times are not recorded (final
+counters only; \texttt{bpf\_missed} $>0$ in only 5/60 controlled reps,
+all 3000-target capped, and queue-lost/notify were 0 in all 60).
+Code, protocol, policy artifacts, and raw JSONL/CSV are in the
+repository at
+\url{https://github.com/mmohammed-net/ebpf-identity-coverage}.
+
+\section{Claim-to-evidence map}
+Every headline claim in the main paper traces to one inventory block
+and one table or results paragraph; qualifiers in this map govern
+abstract, intro, and conclusion restatements.
+\begin{table}[h]
+\caption{Claim-to-evidence map. Scope qualifiers are part of each claim.}
+
+\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.30\textwidth}p{0.30\textwidth}p{0.34\textwidth}@{}}
+\toprule
+Claim & Evidence & Scope \\
+\midrule
+ipBlock 0/100 legit; iptables 100/100 & Policy recorded, main-paper policy table & Pod traffic; host traffic under P1a 100/100 \\
+S3 cross-ns 0/100; S3b same-ns 100/100; P3 creation denied 100/100 & Policy recorded & S3 frozen null; S3b exploratory; P3 creation attempts, not admission \\
+HostNet 30/30 $\rightarrow$ 0/30 & Host block; main-paper policy table & Single node, P2, client 20/20; multi-node untested \\
+Spoof/reuse SYN 20/20 vs 0/20 & Spoof/churn completion & SYN arrival only, never session \\
+Burst 29.6\% $\rightarrow$ 97.2\% (100m) & Burst block, main-paper regimes figure & Capped means with rep ranges, 5 reps; pooled export channel 54.9--56.3\% \\
+Sustained 78.6\% / 32.7\% quiescence & Sustained block, main-paper sustained table & Fixed-$n$, achieved rates in caption; export channel pooled \\
+Queue-lost onset 10.9--61.5\,s & Sustained onsets, main-paper onset table & Loss cells, continuing load, interval-censored; stop-at-onset untested \\
+Exec-loss allocation residual $\le$0.07\,pp & Stage accounting & Pooled sustained; per-rep $\le$0.098\,pp; approximate, not identity \\
+Nowcast MAE 0.01\,pp (94) & Estimator block & Identity check, window-end/quiescence, 3/2 constants \\
+Forecast MAE 2.81/3.30\,pp vs identity-at-$H$ 4.42\,pp & Estimator block, main-paper forecast tables & Held out LORO/LOCO, 21 sustained (3 uncapped no-loss), worst $\approx$11\,pp; no gain in 100m cap fold \\
+Alerts P/R 1.00 & Estimator block & Descriptive, sustained-only, 21 cells, no borderline cells \\
+Restart blind 37.3--37.6\,s & Restart block & Uncapped, 5 reps; 11.6--13.2\% never matched \\
+Sequence loss $>$ event loss & Sequence-ID block & Streamed export channel, $n=5$/cap; caps not rate-matched \\
+Overhead not detected; kprobe 0.666 & Overhead block & This resolution; vs P0 policy arms, kprobe vs P2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+AI tools were used for drafting and writing analysis code; the author takes full responsibility.
+
+\end{document}

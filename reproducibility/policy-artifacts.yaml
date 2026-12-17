@@ -1,0 +1,44 @@
+# Policy/admission artifacts for TNSM eBPF manuscript.
+# P2 CiliumNetworkPolicy: live-exported 2026-12-16 (default ns copy) and harness-embedded exp copy identical in spec.
+# P1a/P3: reconstructed verbatim from harness source policy_driver.py embedded definitions
+# (live exp/atk and Kyverno objects were cleaned up after recorded run; reconstruction noted, not live export).
+# CLIENT placeholder = legitimate client pod IP at run time.
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata: {name: web-ipblock, namespace: exp}
+spec:
+  podSelector: {matchLabels: {app: web}}
+  policyTypes: [Ingress]
+  ingress:
+  - from:
+    - ipBlock: {cidr: CLIENT/32}
+    ports: [{port: 80}]
+---
+apiVersion: cilium.io/v2
+kind: CiliumNetworkPolicy
+metadata: {name: web-allow-client-identity, namespace: exp}
+spec:
+  endpointSelector: {matchLabels: {app: web}}
+  ingress:
+  - fromEndpoints:
+    - matchLabels: {app: client}
+    toPorts:
+    - ports: [{port: "80", protocol: TCP}]
+---
+apiVersion: policies.kyverno.io/v1
+kind: ValidatingPolicy
+metadata: {name: ebpf-p3}
+spec:
+  validationActions: [Deny]
+  failurePolicy: Fail
+  matchConstraints:
+    resourceRules:
+    - apiGroups: [""]
+      apiVersions: ["v1"]
+      operations: ["CREATE"]
+      resources: ["pods"]
+  validations:
+  - expression: "!(has(object.metadata.labels) && 'app' in object.metadata.labels && object.metadata.labels.app == 'client' && !(has(object.spec.serviceAccountName) && object.spec.serviceAccountName == 'client-sa'))"
+    message: "app=client label restricted to client-sa"
+# P1b iptables (in web netns): iptables -F INPUT; iptables -A INPUT -p tcp --dport 80 -s CLIENT -j ACCEPT; (drop rest per harness)
