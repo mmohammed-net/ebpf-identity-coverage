@@ -6,6 +6,7 @@ Muzzamil Mohammed (Independent Researcher, Fremont, CA, USA).
 ## Contents
 - `supplement/` — supplementary material (TeX + PDF): predecessor-block inventory, provenance chronology, claim-to-evidence map
 - `protocol-v2-frozen-2026-12-15.md` — frozen protocol with dated addenda
+- `TNSM-ebpf-v6-prospective-protocol-2026-12-27.md` — prospective protocol + host-limited scaled-rate amendments (2026-12-29); 81/81 clean scaled cells in `data/v6-*-HL.jsonl`, analysis `code/analyze_v6.py`, summary `results/results-prospective-scaled-2026-12-30.md`
 - `results/` — per-block result reports
 - `code/` — harness, coverage estimator, figure scripts, generator
 - `figures/` — v5 figures (PDF/PNG) and figure data CSVs

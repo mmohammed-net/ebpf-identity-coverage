@@ -1,0 +1,132 @@
+{
+ "block": "C",
+ "seed": 2026122703,
+ "written_utc": "2026-12-30T11:26:13.332542+00:00",
+ "amendment": "2026-12-29_host_limited_gate500_rate_scale_1_6_vfork_tiny",
+ "preflight_gate": 500,
+ "rate_divisor": 6,
+ "order": [
+  "C-HL-250m-333-r2",
+  "C-HL-250m-167-r1",
+  "C-HL-250m-167-r2",
+  "C-HL-100m-167-r1",
+  "C-HL-100m-333-r2",
+  "C-HL-250m-333-r1",
+  "C-HL-100m-333-r0",
+  "C-HL-100m-333-r1",
+  "C-HL-250m-333-r0",
+  "C-HL-250m-167-r0",
+  "C-HL-100m-167-r0",
+  "C-HL-100m-167-r2"
+ ],
+ "cells": [
+  {
+   "cell_id": "C-HL-250m-333-r2",
+   "cap": "250m",
+   "rate": 333,
+   "rate_original": 2000,
+   "dur": 180,
+   "rep": 2,
+   "mix": true
+  },
+  {
+   "cell_id": "C-HL-250m-167-r1",
+   "cap": "250m",
+   "rate": 167,
+   "rate_original": 1000,
+   "dur": 180,
+   "rep": 1,
+   "mix": true
+  },
+  {
+   "cell_id": "C-HL-250m-167-r2",
+   "cap": "250m",
+   "rate": 167,
+   "rate_original": 1000,
+   "dur": 180,
+   "rep": 2,
+   "mix": true
+  },
+  {
+   "cell_id": "C-HL-100m-167-r1",
+   "cap": "100m",
+   "rate": 167,
+   "rate_original": 1000,
+   "dur": 180,
+   "rep": 1,
+   "mix": true
+  },
+  {
+   "cell_id": "C-HL-100m-333-r2",
+   "cap": "100m",
+   "rate": 333,
+   "rate_original": 2000,
+   "dur": 180,
+   "rep": 2,
+   "mix": true
+  },
+  {
+   "cell_id": "C-HL-250m-333-r1",
+   "cap": "250m",
+   "rate": 333,
+   "rate_original": 2000,
+   "dur": 180,
+   "rep": 1,
+   "mix": true
+  },
+  {
+   "cell_id": "C-HL-100m-333-r0",
+   "cap": "100m",
+   "rate": 333,
+   "rate_original": 2000,
+   "dur": 180,
+   "rep": 0,
+   "mix": true
+  },
+  {
+   "cell_id": "C-HL-100m-333-r1",
+   "cap": "100m",
+   "rate": 333,
+   "rate_original": 2000,
+   "dur": 180,
+   "rep": 1,
+   "mix": true
+  },
+  {
+   "cell_id": "C-HL-250m-333-r0",
+   "cap": "250m",
+   "rate": 333,
+   "rate_original": 2000,
+   "dur": 180,
+   "rep": 0,
+   "mix": true
+  },
+  {
+   "cell_id": "C-HL-250m-167-r0",
+   "cap": "250m",
+   "rate": 167,
+   "rate_original": 1000,
+   "dur": 180,
+   "rep": 0,
+   "mix": true
+  },
+  {
+   "cell_id": "C-HL-100m-167-r0",
+   "cap": "100m",
+   "rate": 167,
+   "rate_original": 1000,
+   "dur": 180,
+   "rep": 0,
+   "mix": true
+  },
+  {
+   "cell_id": "C-HL-100m-167-r2",
+   "cap": "100m",
+   "rate": 167,
+   "rate_original": 1000,
+   "dur": 180,
+   "rep": 2,
+   "mix": true
+  }
+ ]
+}

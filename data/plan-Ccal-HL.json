@@ -1,0 +1,32 @@
+{
+ "block": "Ccal",
+ "seed": null,
+ "written_utc": "2026-12-30T11:20:32.263946+00:00",
+ "amendment": "2026-12-29_host_limited_gate500_rate_scale_1_6_vfork_tiny",
+ "preflight_gate": 500,
+ "rate_divisor": 6,
+ "order": [
+  "Ccal-HL-uncapped-83-r0",
+  "Ccal-HL-uncapped-83-r1"
+ ],
+ "cells": [
+  {
+   "cell_id": "Ccal-HL-uncapped-83-r0",
+   "cap": "uncapped",
+   "rate": 83,
+   "rate_original": 500,
+   "dur": 60,
+   "rep": 0,
+   "mix": true
+  },
+  {
+   "cell_id": "Ccal-HL-uncapped-83-r1",
+   "cap": "uncapped",
+   "rate": 83,
+   "rate_original": 500,
+   "dur": 60,
+   "rep": 1,
+   "mix": true
+  }
+ ]
+}
